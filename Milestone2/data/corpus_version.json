@@ -1,6 +1,6 @@
 {
-  "version": "corpus-v2026.09.01",
-  "last_updated": "2026-09-01T09:33:38Z",
+  "version": "corpus-v2026.10.01",
+  "last_updated": "2026-10-01T11:07:37Z",
   "phases_run": [
     "1.1",
     "1.2",
@@ -16,9 +16,9 @@
   "collection_name": "mf_faq_corpus",
   "nav_as_of_dates": [
     "2026-05-14",
-    "2026-08-31"
+    "2026-09-30"
   ],
-  "nav_as_of_max": "2026-08-31",
+  "nav_as_of_max": "2026-09-30",
   "fetch_stats": {
     "urls_total": 15,
     "urls_ok": 15,
